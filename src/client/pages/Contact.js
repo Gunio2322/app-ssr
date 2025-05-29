@@ -1,6 +1,8 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
-
+import ContactForm from '../components/ContactForm'; // Import your Contact component
+import ContaktDetails from '../components/ContactDetails'; // Import your Contact component
+import { Divider } from '@mui/material'; // Import Divider for layout
 const Contact = () => {
     return (
         // Using Helmet to manage the document head     
@@ -11,8 +13,11 @@ const Contact = () => {
                         <link rel="canonical" href="http://example.com/about" />
                     </Helmet>
         <div>
-            <h1>Contact Us</h1>
-            <p>You can reach us at contact@example.com.</p>
+            <Divider sx={{ margin: '50px 0' }} />
+            
+            
+            <ContaktDetails />
+<ContactForm />
         </div>
         </>
     );

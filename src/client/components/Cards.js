@@ -1,0 +1,301 @@
+import * as React from 'react';
+import Card from '@mui/material/Card';
+import CardActions from '@mui/material/CardActions';
+import CardContent from '@mui/material/CardContent';
+import CardMedia from '@mui/material/CardMedia';
+import Button from '@mui/material/Button';
+import Typography from '@mui/material/Typography';
+import { Container, Box } from '@mui/material';
+
+export default function Cards() {
+  return (
+    <Container
+      maxWidth={false}
+      sx={{
+        // backgroundColor: '#07182a',
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+        py: { xs: 4, sm: 8 },
+        gap: { xs: 3, sm: 6 },
+
+      }}
+    >
+
+      {/* Karty usług */}
+<Box
+  sx={{
+    display: 'flex',
+    flexDirection: { xs: 'column', md: 'row' }, // Dodano flexDirection dla responsywności
+    flexWrap: 'wrap',
+    gap: 3,
+    justifyContent: 'center',
+    alignItems: 'stretch',
+    width: '100%',
+  }}
+>
+        {/* Karta 1 */}
+        <Card
+          sx={{
+            maxWidth: 280,
+            width: '100%',
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'space-between',
+            position: 'relative',
+            overflow: 'hidden',
+            '&::before': {
+              content: '""',
+              position: 'absolute',
+              inset: 0,
+              zIndex: 1,
+              pointerEvents: 'none',
+              background: 'linear-gradient(rgba(20, 30, 50, 0.75), rgba(9, 119, 245, 0.45))',
+            },
+          }}
+        >
+ <CardMedia
+  component="img"
+  alt="Oprogramowanie PLC"
+  image="/static/images/programowanie-plc-i-diagnostyka-szaf-sterowniczych.png"
+  sx={{
+    position: 'relative',
+    zIndex: 0,
+    width: '100%',
+    height: 260, // wysokość karty, możesz dostosować np. 180 lub 200
+    objectFit: 'cover', // obrazek wypełnia całą szerokość i wysokość, nie jest rozciągnięty
+    objectPosition: 'center',
+  }}
+/>
+          <CardContent sx={{ position: 'relative', zIndex: 2 }}>
+            <Typography gutterBottom variant="h5" component="div" sx={{ color: '#fff', fontWeight: 700 }}>
+              Prefabrykacja szaf sterowniczych
+            </Typography>
+            <Typography variant="body2" sx={{ color: '#e0e0e0' }}>
+              Kompleksowe wykonanie szaf sterowniczych dla przemysłu – od projektu po uruchomienie.
+            </Typography>
+          </CardContent>
+          <CardActions
+            sx={{
+              justifyContent: 'flex-start',
+              gap: 2,
+              pb: 2,
+              position: 'relative',
+              zIndex: 2,
+            }}
+          >
+      <Button
+        variant="outlined"
+        color="secondary"
+        size="small"
+        sx={{
+          ml: { xs: 0, sm: 2 },
+          mt: { xs: 2, sm: 0 },
+        }}
+      >
+  Sczegóły
+      </Button>
+          </CardActions>
+        </Card>
+
+
+<Card
+          sx={{
+            maxWidth: 280,
+            width: '100%',
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'space-between',
+            position: 'relative',
+            overflow: 'hidden',
+            '&::before': {
+              content: '""',
+              position: 'absolute',
+              inset: 0,
+              zIndex: 1,
+              pointerEvents: 'none',
+              background: 'linear-gradient(rgba(20, 30, 50, 0.75), rgba(9, 119, 245, 0.45))',
+            },
+          }}
+        >
+ <CardMedia
+  component="img"
+  alt="Oprogramowanie PLC"
+  image="/static/images/programowanie-plc-i-diagnostyka-szaf-sterowniczych.png"
+  sx={{
+    position: 'relative',
+    zIndex: 0,
+    width: '100%',
+    height: 260, // wysokość karty, możesz dostosować np. 180 lub 200
+    objectFit: 'cover', // obrazek wypełnia całą szerokość i wysokość, nie jest rozciągnięty
+    objectPosition: 'center',
+  }}
+/>
+          <CardContent sx={{ position: 'relative', zIndex: 2 }}>
+            <Typography gutterBottom variant="h5" component="div" sx={{ color: '#fff', fontWeight: 700 }}>
+              Modernizacja szaf sterowniczych
+            </Typography>
+            <Typography variant="body2" sx={{ color: '#e0e0e0' }}>
+              Unowocześnianie i rozbudowa istniejących systemów sterowania dla większej wydajności.
+            </Typography>
+          </CardContent>
+          <CardActions
+            sx={{
+              justifyContent: 'flex-start',
+              gap: 2,
+              pb: 2,
+              position: 'relative',
+              zIndex: 2,
+            }}
+          >
+      <Button
+        variant="outlined"
+        color="secondary"
+        size="small"
+        sx={{
+          ml: { xs: 0, sm: 2 },
+          mt: { xs: 2, sm: 0 },
+        }}
+      >
+  Sczegóły
+      </Button>
+          </CardActions>
+        </Card>
+
+
+
+        
+        {/* Karta 3 */}
+        <Card
+          sx={{
+            maxWidth: 280,
+            width: '100%',
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'space-between',
+            position: 'relative',
+            overflow: 'hidden',
+            '&::before': {
+              content: '""',
+              position: 'absolute',
+              inset: 0,
+              zIndex: 1,
+              pointerEvents: 'none',
+              background: 'linear-gradient(rgba(20, 30, 50, 0.75), rgba(9, 119, 245, 0.45))',
+            },
+          }}
+        >
+          
+  <CardMedia
+  component="img"
+  alt="Oprogramowanie PLC"
+  image="/static/images/programowanie-plc-i-diagnostyka-szaf-sterowniczych.png"
+  sx={{
+    position: 'relative',
+    zIndex: 0,
+    width: '100%',
+    height: 260, // wysokość karty, możesz dostosować np. 180 lub 200
+    objectFit: 'cover', // obrazek wypełnia całą szerokość i wysokość, nie jest rozciągnięty
+    objectPosition: 'center',
+    }}
+  />
+        <CardContent sx={{ position: 'relative', zIndex: 2 }}>
+        <Typography gutterBottom variant="h5" component="div" sx={{ color: '#fff', fontWeight: 700 }}>
+          Oprogramowanie PLC
+        </Typography>
+        <Typography variant="body2" sx={{ color: '#e0e0e0' }}>
+          Programowanie, wdrożenia i wsparcie techniczne dla sterowników PLC.
+        </Typography>
+        </CardContent>
+        <CardActions
+        sx={{
+          justifyContent: 'flex-start',
+          gap: 2,
+          pb: 2,
+          position: 'relative',
+          zIndex: 2,
+        }}
+        >
+      <Button
+        variant="outlined"
+        color="secondary"
+        size="small"
+        sx={{
+          ml: { xs: 0, sm: 2 },
+          mt: { xs: 2, sm: 0 },
+        }}
+      >
+  Sczegóły
+      </Button>
+        </CardActions>
+      </Card>
+
+
+      <Card
+        sx={{
+        maxWidth: 280,
+        width: '100%',
+        display: 'flex',
+        flexDirection: 'column',
+        justifyContent: 'space-between',
+        position: 'relative',
+        overflow: 'hidden',
+        '&::before': {
+          content: '""',
+          position: 'absolute',
+          inset: 0,
+          zIndex: 1,
+          pointerEvents: 'none',
+          background: 'linear-gradient(rgba(20, 30, 50, 0.75), rgba(9, 119, 245, 0.45))',
+        },
+        }}
+      >
+  <CardMedia
+  component="img"
+  alt="Oprogramowanie PLC"
+  image="/static/images/programowanie-plc-i-diagnostyka-szaf-sterowniczych.png"
+  sx={{
+    position: 'relative',
+    zIndex: 0,
+    width: '100%',
+    height: 260, // wysokość karty, możesz dostosować np. 180 lub 200
+    objectFit: 'cover', // obrazek wypełnia całą szerokość i wysokość, nie jest rozciągnięty
+    objectPosition: 'center',
+  }}
+/>
+        <CardContent sx={{ position: 'relative', zIndex: 2 }}>
+        <Typography gutterBottom variant="h5" component="div" sx={{ color: '#fff', fontWeight: 700 }}>
+         Serwis i utrzymanie ruchu
+        </Typography>
+        <Typography variant="body2" sx={{ color: '#e0e0e0' }}>
+          Oferujemy kompleksowy serwis i naprawy szaf sterowniczych oraz urządzeń automatyki przemysłowej. 
+        </Typography>
+        </CardContent>
+        <CardActions
+        sx={{
+          justifyContent: 'flex-start',
+          gap: 2,
+          pb: 2,
+          position: 'relative',
+          zIndex: 2,
+        }}
+        >
+      <Button
+        variant="outlined"
+        color="secondary"
+        size="small"
+        sx={{
+          ml: { xs: 0, sm: 2 },
+          mt: { xs: 2, sm: 0 },
+        }}
+      >
+  Sczegóły
+      </Button>
+        </CardActions>
+      </Card>
+
+        
+      </Box>
+    </Container>
+  );
+}
