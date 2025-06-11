@@ -43,6 +43,7 @@ export default function AppAppBar() {
       position="fixed"
       sx={{
         boxShadow: 0,
+            // border: '1px solid #f4f4f5',
         bgcolor: 'background.default',
         backgroundImage: 'none',
         mt: 'calc(var(--template-frame-height, 0px) + 28px)',
@@ -67,6 +68,7 @@ export default function AppAppBar() {
                     textTransform: 'none',
                     fontSize: '1.1rem',
                     borderRadius: 2,
+                          // border: '1px solid #f4f4f5',
                   }}
                 >
                   {item.label}

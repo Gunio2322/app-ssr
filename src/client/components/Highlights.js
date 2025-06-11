@@ -11,6 +11,7 @@ import QueryStatsRoundedIcon from '@mui/icons-material/QueryStatsRounded';
 import SettingsSuggestRoundedIcon from '@mui/icons-material/SettingsSuggestRounded';
 import SupportAgentRoundedIcon from '@mui/icons-material/SupportAgentRounded';
 import ThumbUpAltRoundedIcon from '@mui/icons-material/ThumbUpAltRounded';
+import { Divider } from '@mui/material';
 const items = [
   {
     icon: <SettingsSuggestRoundedIcon />,
@@ -55,10 +56,15 @@ export default function Highlights() {
     <Box
       id="highlights"
       sx={{
-        pt: { xs: 4, sm: 12 },
+        pt: { xs: 4, sm: 16 },
         pb: { xs: 8, sm: 16 },
+        height: {xs: 'auto', sm: '80vh' },
+        display: 'flex',
         color: 'white',
-        bgcolor: 'grey.900',
+                          backgroundImage: `
+  linear-gradient(rgba(7, 8, 8, 0.6), rgb(12 53 115 / 56%)),
+  url(/static/images/foto1.webp)
+`,
       }}
     >
       <Container
@@ -66,23 +72,22 @@ export default function Highlights() {
           position: 'relative',
           display: 'flex',
           flexDirection: 'column',
-          alignItems: 'center',
+          alignItems: 'left',
           gap: { xs: 3, sm: 6 },
         }}
       >
         <Box
           sx={{
             width: { sm: '100%', md: '60%' },
-            textAlign: { sm: 'left', md: 'leaft' },
+          
+            textAlign: { sm: 'left', md: 'left' },
           }}
         >
           <Typography component="h2" variant="h4" gutterBottom>
-            Highlights
+            Doświadczenie i Profesjonalizm w Każdym Projekcie Szafy Sterowniczej
           </Typography>
           <Typography variant="body1" sx={{ color: 'grey.400' }}>
-            Explore why our product stands out: adaptability, durability,
-            user-friendly design, and innovation. Enjoy reliable customer support and
-            precision in every detail.
+Nasz zespół specjalistów z wieloletnim doświadczeniem w branży automatyki i elektroniki gwarantuje najwyższą jakość wykonania i modernizacji szaf sterowniczych. Stawiamy na indywidualne podejście, precyzję i terminowość realizacji.
           </Typography>
         </Box>
         <Grid container spacing={2}>
@@ -97,8 +102,8 @@ export default function Highlights() {
                   color: 'inherit',
                   p: 3,
                   height: '100%',
-                  borderColor: 'hsla(220, 25%, 25%, 0.3)',
-                  backgroundColor: '#1c1f27',
+                  borderColor: 'hsla(240, 2.70%, 7.30%, 0.30)',
+                  backgroundColor: '#3757ab70',
                 }}
               >
                 <Box sx={{ opacity: '50%' }}>{item.icon}</Box>
@@ -106,6 +111,7 @@ export default function Highlights() {
                   <Typography gutterBottom sx={{ fontWeight: 'medium' }}>
                     {item.title}
                   </Typography>
+                  <Divider sx={{ my: 1, borderColor: 'grey.600' }} />
                   <Typography variant="body2" sx={{ color: 'grey.400' }}>
                     {item.description}
                   </Typography>

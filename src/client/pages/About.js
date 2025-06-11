@@ -1,27 +1,22 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Container, Typography, Button } from '@mui/material';
+import AboutDetails from '../components/AboutDetails'; // Import your AboutDetails component
 
 const About = () => {
     return (
         <>
             <Helmet>
-                <title>About Us srus</title>
+                <title>O naszej firmie</title>
                 <meta name="description" content="Learn more about us on this page." />
                 <link rel="canonical" href="http://example.com/about" />
             </Helmet>
 
-            <Container>
-                <Typography variant="h1" gutterBottom>
-                    About Us
-                </Typography>
-                <Typography variant="body1" paragraph>
-                    This is the About page of the React SSR application.
-                </Typography>
-                <Button variant="contained" color="primary">
-                    Learn More
-                </Button>
-            </Container>
+
+<AboutDetails />
+
+
+{/*  */}
         </>
     );
 };

@@ -26,17 +26,20 @@ const Home = () => {
             </Helmet>
             {/* <AppAppBar /> */}
             <Hero />
-             <Divider />
+             {/* <Divider 
+               sx={{ borderColor: '#dc004e' }}/> */}
             <Cards />
             <Highlights />
          
             <Servis /> 
+           
             {/* <Features /> */}
             {/* <LogoCollection /> */}
             {/* <Pricing />
             <Testimonials /> */}
-            <FAQ />
-            <Divider />
+          
+            {/* <Divider 
+            sx={{ borderColor: '#dc004e' }} /> */}
             {/* <Footer /> */}
         </Box>
     );

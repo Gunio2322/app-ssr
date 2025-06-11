@@ -12,11 +12,11 @@ export default function Cards() {
     <Container
       maxWidth={false}
       sx={{
-        // backgroundColor: '#07182a',
+        backgroundimage: 'url(/static/images/test1.webp)',
         display: 'flex',
         flexDirection: 'column',
         alignItems: 'center',
-        py: { xs: 4, sm: 8 },
+        py: { xs: 6, sm: 20 },
         gap: { xs: 3, sm: 6 },
 
       }}
@@ -28,32 +28,35 @@ export default function Cards() {
     display: 'flex',
     flexDirection: { xs: 'column', md: 'row' }, // Dodano flexDirection dla responsywności
     flexWrap: 'wrap',
-    gap: 3,
+    gap: 6,
     justifyContent: 'center',
     alignItems: 'stretch',
     width: '100%',
   }}
 >
         {/* Karta 1 */}
-        <Card
-          sx={{
-            maxWidth: 280,
-            width: '100%',
-            display: 'flex',
-            flexDirection: 'column',
-            justifyContent: 'space-between',
-            position: 'relative',
-            overflow: 'hidden',
-            '&::before': {
-              content: '""',
-              position: 'absolute',
-              inset: 0,
-              zIndex: 1,
-              pointerEvents: 'none',
-              background: 'linear-gradient(rgba(20, 30, 50, 0.75), rgba(9, 119, 245, 0.45))',
-            },
-          }}
-        >
+<Card
+  sx={{
+    maxWidth: 280,
+    width: '100%',
+    display: 'flex',
+    flexDirection: 'column',
+    justifyContent: 'space-between',
+    position: 'relative',
+    overflow: 'hidden',
+    boxShadow: '0 0 24px 12px hsla(210, 46.00%, 55.70%, 0.20)', // shadow dla całej karty
+    border: '1px solid',
+    borderColor: 'grey.700',
+    '&::before': {
+      content: '""',
+      position: 'absolute',
+      inset: 0,
+      zIndex: 1,
+      pointerEvents: 'none',
+      background: 'linear-gradient(rgba(20, 30, 50, 0.75), rgba(9, 119, 245, 0.45))',
+    },
+  }}
+>
  <CardMedia
   component="img"
   alt="Oprogramowanie PLC"
@@ -100,24 +103,27 @@ export default function Cards() {
 
 
 <Card
-          sx={{
-            maxWidth: 280,
-            width: '100%',
-            display: 'flex',
-            flexDirection: 'column',
-            justifyContent: 'space-between',
-            position: 'relative',
-            overflow: 'hidden',
-            '&::before': {
-              content: '""',
-              position: 'absolute',
-              inset: 0,
-              zIndex: 1,
-              pointerEvents: 'none',
-              background: 'linear-gradient(rgba(20, 30, 50, 0.75), rgba(9, 119, 245, 0.45))',
-            },
-          }}
-        >
+  sx={{
+    maxWidth: 280,
+    width: '100%',
+    display: 'flex',
+    flexDirection: 'column',
+    justifyContent: 'space-between',
+    position: 'relative',
+    overflow: 'hidden',
+    boxShadow: '0 0 24px 12px hsla(210, 46.00%, 55.70%, 0.20)', // shadow dla całej karty
+    border: '1px solid',
+    borderColor: 'grey.700',
+    '&::before': {
+      content: '""',
+      position: 'absolute',
+      inset: 0,
+      zIndex: 1,
+      pointerEvents: 'none',
+      background: 'linear-gradient(rgba(20, 30, 50, 0.75), rgba(9, 119, 245, 0.45))',
+    },
+  }}
+>
  <CardMedia
   component="img"
   alt="Oprogramowanie PLC"
@@ -166,25 +172,28 @@ export default function Cards() {
 
         
         {/* Karta 3 */}
-        <Card
-          sx={{
-            maxWidth: 280,
-            width: '100%',
-            display: 'flex',
-            flexDirection: 'column',
-            justifyContent: 'space-between',
-            position: 'relative',
-            overflow: 'hidden',
-            '&::before': {
-              content: '""',
-              position: 'absolute',
-              inset: 0,
-              zIndex: 1,
-              pointerEvents: 'none',
-              background: 'linear-gradient(rgba(20, 30, 50, 0.75), rgba(9, 119, 245, 0.45))',
-            },
-          }}
-        >
+<Card
+  sx={{
+    maxWidth: 280,
+    width: '100%',
+    display: 'flex',
+    flexDirection: 'column',
+    justifyContent: 'space-between',
+    position: 'relative',
+    overflow: 'hidden',
+    boxShadow: '0 0 24px 12px hsla(210, 46.00%, 55.70%, 0.20)', // shadow dla całej karty
+    border: '1px solid',
+    borderColor: 'grey.700',
+    '&::before': {
+      content: '""',
+      position: 'absolute',
+      inset: 0,
+      zIndex: 1,
+      pointerEvents: 'none',
+      background: 'linear-gradient(rgba(20, 30, 50, 0.75), rgba(9, 119, 245, 0.45))',
+    },
+  }}
+>
           
   <CardMedia
   component="img"
@@ -232,24 +241,27 @@ export default function Cards() {
 
 
       <Card
-        sx={{
-        maxWidth: 280,
-        width: '100%',
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'space-between',
-        position: 'relative',
-        overflow: 'hidden',
-        '&::before': {
-          content: '""',
-          position: 'absolute',
-          inset: 0,
-          zIndex: 1,
-          pointerEvents: 'none',
-          background: 'linear-gradient(rgba(20, 30, 50, 0.75), rgba(9, 119, 245, 0.45))',
-        },
-        }}
-      >
+  sx={{
+    maxWidth: 280,
+    width: '100%',
+    display: 'flex',
+    flexDirection: 'column',
+    justifyContent: 'space-between',
+    position: 'relative',
+    overflow: 'hidden',
+    boxShadow: '0 0 24px 12px hsla(210, 46.00%, 55.70%, 0.20)', // shadow dla całej karty
+    border: '1px solid',
+    borderColor: 'grey.700',
+    '&::before': {
+      content: '""',
+      position: 'absolute',
+      inset: 0,
+      zIndex: 1,
+      pointerEvents: 'none',
+      background: 'linear-gradient(rgba(20, 30, 50, 0.75), rgba(9, 119, 245, 0.45))',
+    },
+  }}
+>
   <CardMedia
   component="img"
   alt="Oprogramowanie PLC"
