@@ -13,7 +13,9 @@ import MenuIcon from '@mui/icons-material/Menu';
 import CloseRoundedIcon from '@mui/icons-material/CloseRounded';
 import { Link } from 'react-router-dom';
 import ColorModeIconDropdown from '../../shared-theme/ColorModeIconDropdown';
-
+// import { useTheme } from '@mui/material/styles';
+// const theme = useTheme();
+// console.log(theme.breakpoints.values);
 const StyledToolbar = styled(Toolbar)(({ theme }) => ({
   display: 'flex',
   alignItems: 'center',
@@ -35,7 +37,7 @@ export default function AppAppBar() {
 
   // const handleDrawerOpen = () => setOpen(true);
   const handleDrawerOpen = () => {
-  // console.log('Drawer open');
+  console.log('Drawer open');
   setOpen(true);
 };
   const handleDrawerClose = () => setOpen(false);
@@ -56,6 +58,8 @@ export default function AppAppBar() {
         bgcolor: 'transparent',
         backgroundImage: 'none',
         mt: 'calc(var(--template-frame-height, 0px) + 28px)',
+            zIndex: (theme) => theme.zIndex.drawer + 1, // <-- dodaj to!
+
       }}
     >
       <Container maxWidth="lg">

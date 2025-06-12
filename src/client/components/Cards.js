@@ -16,8 +16,8 @@ export default function Cards() {
         display: 'flex',
         flexDirection: 'column',
         alignItems: 'center',
-        py: { xs: 6, sm: 20 },
-        gap: { xs: 3, sm: 6 },
+        py: { xs: 12, sm: 20 },
+        gap: { xs: 12, sm: 6 },
 
       }}
     >
@@ -28,14 +28,14 @@ export default function Cards() {
     display: 'flex',
     flexDirection: { xs: 'column', md: 'row' }, // Dodano flexDirection dla responsywności
     flexWrap: 'wrap',
-    gap: 6,
+    gap: { xs: 6, sm: 6, md: 6 }, // Ustawienie odstępów między kartami,
     justifyContent: 'center',
-    alignItems: 'stretch',
+    alignItems: { xs: 'center', md: 'stretch' }, // <-- dodano wyśrodkowanie na mobile
     width: '100%',
   }}
 >
         {/* Karta 1 */}
-<Card
+{/* <Card
   sx={{
     maxWidth: 280,
     width: '100%',
@@ -57,8 +57,8 @@ export default function Cards() {
     },
   }}
 >
- <CardMedia
-  component="img"
+ {/* <CardMedia */
+  /* component="img"
   alt="Oprogramowanie PLC"
   image="/static/images/programowanie-plc-i-diagnostyka-szaf-sterowniczych.png"
   sx={{
@@ -99,7 +99,7 @@ export default function Cards() {
   Sczegóły
       </Button>
           </CardActions>
-        </Card>
+        </Card> */}
 
 
 <Card
