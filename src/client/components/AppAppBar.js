@@ -98,9 +98,12 @@ export default function AppAppBar() {
               open={open}
               onClose={handleDrawerClose}
               PaperProps={{
-                sx: {
-                  top: 'var(--template-frame-height, 0px)',
-                },
+                // sx: {
+                //   top: 'var(--template-frame-height, 0px)',
+                // },
+                  sx: {
+    top: '80px', // lub wysokość Twojego AppBar
+  },
               }}
             >
               <Box sx={{ p: 2, backgroundColor: 'background.default' }}>
