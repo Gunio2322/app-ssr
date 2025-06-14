@@ -17,37 +17,35 @@ const StyledBox = styled('div')(({ theme }) => ({
     marginTop: theme.spacing(8),
     borderRadius: (theme.vars || theme).shape.borderRadius,
     outline: '6px solid',
-    outlineColor: 'hsla(220, 25%, 80%, 0.2)',
+    outlineColor: theme.palette.mode === 'dark' ? 'hsla(220, 20%, 42%, 0.1)' : 'hsla(220, 25%, 80%, 0.2)',
     border: '1px solid',
-    borderColor: (theme.vars || theme).palette.grey[200],
-    boxShadow: '0 0 12px 8px hsla(220, 25%, 80%, 0.2)',
-    backgroundImage: `url(${process.env.TEMPLATE_IMAGE_URL || 'https://mui.com'}/static/screenshots/material-ui/getting-started/templates/dashboard.jpg)`,
+    borderColor: theme.palette.mode === 'dark'
+        ? (theme.vars || theme).palette.grey[700]
+        : (theme.vars || theme).palette.grey[200],
+    boxShadow: theme.palette.mode === 'dark'
+        ? '0 0 24px 12px hsla(210, 100%, 25%, 0.2)'
+        : '0 0 12px 8px hsla(220, 25%, 80%, 0.2)',
+    backgroundImage: theme.palette.mode === 'dark'
+        ? `url(${process.env.TEMPLATE_IMAGE_URL || 'https://mui.com'}/static/screenshots/material-ui/getting-started/templates/dashboard-dark.jpg)`
+        : `url(${process.env.TEMPLATE_IMAGE_URL || 'https://mui.com'}/static/screenshots/material-ui/getting-started/templates/dashboard.jpg)`,
     backgroundSize: 'cover',
     [theme.breakpoints.up('sm')]: {
         marginTop: theme.spacing(10),
         height: 700,
     },
-    ...theme.applyStyles('dark', {
-        boxShadow: '0 0 24px 12px hsla(210, 100%, 25%, 0.2)',
-        backgroundImage: `url(${process.env.TEMPLATE_IMAGE_URL || 'https://mui.com'}/static/screenshots/material-ui/getting-started/templates/dashboard-dark.jpg)`,
-        outlineColor: 'hsla(220, 20%, 42%, 0.1)',
-        borderColor: (theme.vars || theme).palette.grey[700],
-    }),
 }));
 
-export default function Hero() {
+export default function AboutDetails() {
     return (
         <Box
-            id="hero"
+            // id="hero"
             sx={(theme) => ({
                 width: '100%',
                 backgroundRepeat: 'no-repeat',
                 backgroundImage:
-                    'radial-gradient(ellipse 80% 50% at 50% -20%, hsl(210, 100%, 90%), transparent)',
-                ...theme.applyStyles('dark', {
-                    backgroundImage:
-                        'radial-gradient(ellipse 80% 50% at 50% -20%, hsl(210, 100%, 16%), transparent)',
-                }),
+                    theme.palette.mode === 'dark'
+                        ? 'radial-gradient(ellipse 80% 50% at 50% -20%, hsl(210, 100%, 16%), transparent)'
+                        : 'radial-gradient(ellipse 80% 50% at 50% -20%, hsl(210, 100%, 90%), transparent)',
             })}
         >
             <Container
@@ -200,7 +198,7 @@ export default function Hero() {
                         .
                     </Typography>
                 </Stack>
-                <StyledBox id="image" />
+                {/* <StyledBox id="image" /> */}
             </Container>
         </Box>
     );

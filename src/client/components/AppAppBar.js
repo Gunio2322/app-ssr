@@ -37,7 +37,7 @@ export default function AppAppBar() {
 
   // const handleDrawerOpen = () => setOpen(true);
   const handleDrawerOpen = () => {
-  console.log('Drawer open');
+  // console.log('Drawer open');
   setOpen(true);
 };
   const handleDrawerClose = () => setOpen(false);
