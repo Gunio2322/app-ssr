@@ -9,14 +9,11 @@ const About = () => {
             <Helmet>
                 <title>O naszej firmie</title>
                 <meta name="description" content="Learn more about us on this page." />
-                <link rel="canonical" href="http://example.com/about" />
+                <link rel="canonical" href="http://enerjana.pl/about" />
             </Helmet>
 
 
 <AboutDetails />
-
-
-{/*  */}
         </>
     );
 };

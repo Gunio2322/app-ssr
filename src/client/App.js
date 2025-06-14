@@ -29,9 +29,6 @@ const App = () => {
                 <CssBaseline />
                 
                 <AppAppBar />
-                {/* <Drawer anchor="top" open={true}>
-                    {/* Drawer content goes here */}
-                {/* </Drawer> */}
                 <Routes> 
                     <Route path="/" element={<Home />} />
                     <Route path="/about" element={<About />} />

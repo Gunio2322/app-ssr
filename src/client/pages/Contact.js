@@ -10,7 +10,7 @@ const Contact = () => {
                     <Helmet>
                         <title>Contact Us srus</title>
                         <meta name="description" content="Learn more about us on this page." />
-                        <link rel="canonical" href="http://example.com/about" />
+                        <link rel="canonical" href="http://enerjana.pl/kontakt" />
                     </Helmet>
         <div>
             <Divider sx={{ margin: '50px 0' }} />

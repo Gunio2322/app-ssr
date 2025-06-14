@@ -18,10 +18,10 @@ export default function Hero() {
         display: 'flex',
         flexDirection: 'column',
         justifyContent: 'center',
-backgroundImage: `
-  linear-gradient(rgba(7, 8, 8, 0.6), rgb(12 53 115 / 56%)),
-  url(/static/images/test1.webp)
-`,
+        backgroundImage: `
+          linear-gradient(rgba(7, 8, 8, 0.6), rgb(12 53 115 / 56%)),
+          url(/static/images/test1.webp)
+        `,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundRepeat: 'no-repeat',
@@ -32,7 +32,7 @@ backgroundImage: `
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'left',
-          pt: { xs: 14, sm: 20 },
+          pt: { xs: 14, sm: 20, md: 28 }, // zwiększony padding-top dla desktop
           pb: { xs: 8, sm: 12 },
           flex: 1,
         }}
@@ -52,7 +52,7 @@ backgroundImage: `
               display: 'flex',
               flexDirection: { xs: 'column', sm: 'row' },
               alignItems: 'left',
-              fontSize: { xs: '3rem', sm: '8rem' },
+              fontSize: { xs: '3rem', sm: '7rem' },
               fontWeight: 700,
               color: '#fff',
               textShadow: '0 2px 16px #000',
@@ -61,12 +61,11 @@ backgroundImage: `
             Szafy Sterownicze
           </Typography>
           <Typography 
-            // component="span"
             variant="h2"
             sx={{
-    fontSize: { xs: '2rem', sm: '2rem', md: '3rem' },
+              fontSize: { xs: '2rem', sm: '2rem', md: '3rem' },
               color: 'primary.main',
-                            textAlign: { sm:'left', md: 'left' }, 
+              textAlign: { sm:'left', md: 'left' }, 
               fontWeight: 700,
               textShadow: '0 2px 8px #000',
             }}
@@ -77,7 +76,6 @@ backgroundImage: `
             sx={{
               fontSize: { sm: '1rem', md: '1.3rem' },
               textAlign: { sm:'left', md: 'left' }, 
-
               color: '#f0f0f0',
               width: { sm: '100%', md: '100%' },
               textShadow: '0 1px 8px #000',
@@ -87,7 +85,7 @@ backgroundImage: `
           </Typography>
         </Stack>
         <CallToAction />
-{/* <Cards /> */}
+        {/* <Cards /> */}
       </Container>
     </Box>
   );

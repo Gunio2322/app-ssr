@@ -8,10 +8,11 @@ export default function CallToAction() {
       sx={{
         display: 'flex',
         flexDirection: { xs: 'column', sm: 'row' },
-        justifyContent: 'left',
-        alignItems: 'center',
+        justifyContent: { xs: 'flex-start', sm: 'flex-start' },
+        alignItems: { xs: 'flex-start', sm: 'center' },
         height: '20vh',
         gap: { xs: 2, sm: 0 },
+        py: { xs: 4, sm: 0 },
       }}
     >
       <Button variant="contained" color="primary" size="large">
@@ -26,7 +27,7 @@ export default function CallToAction() {
           mt: { xs: 2, sm: 0 },
         }}
       >
-  Zapytaj o wycenę
+        Zapytaj o wycenę
       </Button>
     </Box>
   );
