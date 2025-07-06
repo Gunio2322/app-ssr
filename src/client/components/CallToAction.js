@@ -15,17 +15,29 @@ export default function CallToAction() {
         py: { xs: 4, sm: 0 },
       }}
     >
-      <Button variant="contained" color="primary" size="large">
+      <Button
+        variant="contained"
+        color="primary"
+        // size="large"
+        sx={{
+             size:{ xs:"large" , sm:"medium", sm:"small"}
+        }}
+        component="a"
+        href="/oferta"
+      >
         Nasza oferta usług
       </Button>
       <Button
         variant="outlined"
         color="secondary"
-        size="large"
+       
         sx={{
           ml: { xs: 0, sm: 2 },
           mt: { xs: 2, sm: 0 },
+           size:{ xs:"large" , sm:"medium", sm:"small"}
         }}
+        component="a"
+        href="/kontakt"
       >
         Zapytaj o wycenę
       </Button>

@@ -25,37 +25,43 @@ const ContactDetails = () => {
                 }}
             >
                 <Typography variant="h5" gutterBottom>
-                    Contact Information
+                    Informacje kontaktowe
                 </Typography>
                 <List>
-                    <ListItem>
+                                      <ListItem>
                         <ListItemText
-                            primary="Headquarters Address"
-                            secondary="123 Main Street, Suite 400, Cityville, Country"
+                            primary="Nazwa firmy"
+                            secondary="FHU Enerjana Mariusz Głuszcz"
                         />
                     </ListItem>
                     <ListItem>
                         <ListItemText
-                            primary="Phone Number"
-                            secondary="+1 (123) 456-7890"
+                            primary="Siedziba firmy"
+                            secondary="Cielądz 42a, 96-214 Cielądz, Polska"
+                        />
+                    </ListItem>
+                    <ListItem>
+                        <ListItemText
+                            primary="Telefon"
+                            secondary="+48 792 425 411"
                         />
                     </ListItem>
                     <ListItem>
                         <ListItemText
                             primary="Email Address"
-                            secondary="contact@example.com"
+                            secondary="enerjana2@gmail.com"
                         />
                     </ListItem>
                     <ListItem>
                         <ListItemText
-                            primary="Contact Person"
-                            secondary="John Doe, Customer Support Manager"
+                            primary="Osoba kontaktowa"
+                            secondary="mariusz Głuszcz, Customer Support Manager"
                         />
                     </ListItem>
                     <ListItem>
                         <ListItemText
-                            primary="Business Hours"
-                            secondary="Monday - Friday: 9:00 AM - 5:00 PM"
+                            primary="Godziny pracy"
+                            secondary="Poniedziałek - Piątek: 8:00 - 16:00"
                         />
                     </ListItem>
                 </List>
@@ -64,8 +70,8 @@ const ContactDetails = () => {
             {/* Sekcja obrazka */}
             <Box
                 component="img"
-                src="https://images.unsplash.com/photo-1742837581522-111d23b69a04?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-                alt="Office"
+                src="/static/images/kontakt-enerjana.webp"
+                alt="kontakt z firmą enerjana"
                 sx={{
                     flex: 1,
                     objectFit: 'cover',

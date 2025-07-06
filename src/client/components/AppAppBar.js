@@ -44,9 +44,18 @@ export default function AppAppBar() {
 
   const menuItems = [
     { label: 'Home', path: '/' },
-    { label: 'About', path: '/about' },
-    { label: 'Contact', path: '/contact' },
-    { label: 'Blog', path: '/blog' },
+    { label: 'O nas', path: '/o-firmie' },
+    { label: 'Kontakt', path: '/kontakt' },
+    { 
+      label: 'Oferta', 
+      path: '/oferta',
+      submenu: [
+        { label: 'Modernizacja', path: '/oferta/modernizacja-szaf' },
+        { label: 'Programowanie', path: '/oferta/programowanie-plc' },
+        { label: 'Prefabrykacja', path: '/oferta/prefabrykacja-szaf' },
+        { label: 'Utrzymanie ruchu', path: '/oferta/utrzymanie-ruchu' },
+      ]
+    },
   ];
 
   return (

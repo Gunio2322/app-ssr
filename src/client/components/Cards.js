@@ -12,7 +12,7 @@ export default function Cards() {
     <Container
       maxWidth={false}
       sx={{
-        backgroundimage: 'url(/static/images/test1.webp)',
+        backgroundimage: 'url(/images/test1.webp)',
         display: 'flex',
         flexDirection: 'column',
         alignItems: 'center',
@@ -35,7 +35,7 @@ export default function Cards() {
   }}
 >
         {/* Karta 1 */}
-{/* <Card
+<Card
   sx={{
     maxWidth: 280,
     width: '100%',
@@ -57,10 +57,10 @@ export default function Cards() {
     },
   }}
 >
- {/* <CardMedia */
-  /* component="img"
+ <CardMedia 
+   component="img"
   alt="Oprogramowanie PLC"
-  image="/static/images/programowanie-plc-i-diagnostyka-szaf-sterowniczych.png"
+  image="/static/images/prefabrykacja-szaf-sterowniczych.png"
   sx={{
     position: 'relative',
     zIndex: 0,
@@ -68,40 +68,42 @@ export default function Cards() {
     height: 260, // wysokość karty, możesz dostosować np. 180 lub 200
     objectFit: 'cover', // obrazek wypełnia całą szerokość i wysokość, nie jest rozciągnięty
     objectPosition: 'center',
-  }}
-/>
-          <CardContent sx={{ position: 'relative', zIndex: 2 }}>
-            <Typography gutterBottom variant="h5" component="div" sx={{ color: '#fff', fontWeight: 700 }}>
-              Prefabrykacja szaf sterowniczych
-            </Typography>
-            <Typography variant="body2" sx={{ color: '#e0e0e0' }}>
-              Kompleksowe wykonanie szaf sterowniczych dla przemysłu – od projektu po uruchomienie.
-            </Typography>
-          </CardContent>
-          <CardActions
-            sx={{
-              justifyContent: 'flex-start',
-              gap: 2,
-              pb: 2,
-              position: 'relative',
-              zIndex: 2,
-            }}
-          >
-      <Button
-        variant="outlined"
-        color="secondary"
-        size="small"
+    }}
+  />
+        <CardContent sx={{ position: 'relative', zIndex: 2 }}>
+        <Typography gutterBottom variant="h5" component="div" sx={{ color: '#fff', fontWeight: 700 }}>
+          Prefabrykacja szaf sterowniczych
+        </Typography>
+        <Typography variant="body2" sx={{ color: '#e0e0e0' }}>
+          Kompleksowe wykonanie szaf sterowniczych dla przemysłu – od projektu po uruchomienie.
+        </Typography>
+        </CardContent>
+        <CardActions
         sx={{
-          ml: { xs: 0, sm: 2 },
-          mt: { xs: 2, sm: 0 },
+          justifyContent: 'flex-start',
+          gap: 2,
+          pb: 2,
+          position: 'relative',
+          zIndex: 2,
         }}
+        >
+      <Button
+      variant="outlined"
+      color="secondary"
+      size="small"
+      sx={{
+        ml: { xs: 0, sm: 2 },
+        mt: { xs: 2, sm: 0 },
+      }}
+      component="a"
+      href="/oferta/szafy-sterownicze"
       >
-  Sczegóły
+    Sczegóły
       </Button>
-          </CardActions>
-        </Card> */}
+        </CardActions>
+      </Card>
 
-
+  {/* karta 2 */}
 <Card
   sx={{
     maxWidth: 280,
@@ -127,7 +129,7 @@ export default function Cards() {
  <CardMedia
   component="img"
   alt="Oprogramowanie PLC"
-  image="/static/images/programowanie-plc-i-diagnostyka-szaf-sterowniczych.png"
+  image="/static/images/modernizacja-szaf-sterowniczych.png"
   sx={{
     position: 'relative',
     zIndex: 0,
@@ -239,7 +241,7 @@ export default function Cards() {
         </CardActions>
       </Card>
 
-
+{/* karta 4 */}
       <Card
   sx={{
     maxWidth: 280,
@@ -265,7 +267,7 @@ export default function Cards() {
   <CardMedia
   component="img"
   alt="Oprogramowanie PLC"
-  image="/static/images/programowanie-plc-i-diagnostyka-szaf-sterowniczych.png"
+  image="/static/images/serwis-i-utrzymanie-ruchu.png"
   sx={{
     position: 'relative',
     zIndex: 0,
