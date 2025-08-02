@@ -164,6 +164,9 @@ export default function Cards() {
           ml: { xs: 0, sm: 2 },
           mt: { xs: 2, sm: 0 },
         }}
+              component="a"
+      href="/oferta/modernizacja-szaf-sterowniczych"
+      
       >
   Sczegóły
       </Button>
@@ -235,6 +238,9 @@ export default function Cards() {
           ml: { xs: 0, sm: 2 },
           mt: { xs: 2, sm: 0 },
         }}
+              component="a"
+      href="/oferta/programowanie-plc"
+      
       >
   Sczegóły
       </Button>
@@ -302,6 +308,8 @@ export default function Cards() {
           ml: { xs: 0, sm: 2 },
           mt: { xs: 2, sm: 0 },
         }}
+                      component="a"
+      href="/oferta/servis-i-utrzymanie-ruchu"
       >
   Sczegóły
       </Button>

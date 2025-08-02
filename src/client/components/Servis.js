@@ -6,14 +6,17 @@ import Button from '@mui/material/Button';
 import Grid from '@mui/material/Grid';
 import Card from '@mui/material/Card';
 import CardContent from '@mui/material/CardContent';
-import { Divider } from '@mui/material';
+import Divider from '@mui/material/Divider';
+import CheckCircleIcon from '@mui/icons-material/CheckCircle';
 
 export default function Servis() {
+  // Umożliwia edycję stylów dla mobile, tablet i desktop przez sx z breakpoints
   return (
     <Box
       sx={{
-        pt: { xs: 4, sm: 12 },
-        pb: { xs: 8, sm: 16 },
+        width: '100%',
+        pt: { xs: 4, sm: 8, md: 12 },
+        pb: { xs: 6, sm: 12, md: 16 },
         bgcolor: '#07182a',
         color: 'white',
       }}
@@ -24,80 +27,129 @@ export default function Servis() {
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
-          gap: { xs: 3, sm: 6 },
+          gap: { xs: 2, sm: 4, md: 6 },
         }}
         maxWidth="lg"
       >
         <Box
           sx={{
             width: '100%',
-            textAlign: 'left',
+            textAlign: { xs: 'left', sm: 'left' },
+            px: { xs: 1, sm: 0 },
           }}
         >
-          <Typography component="h2" variant="h4" gutterBottom>
-            Poznaj nasz zakres usług w obszarze szaf sterowniczych
+          <Typography component="h3" variant="h4" gutterBottom>
+            Poznaj nasz zakres usług w obszarze wykonania i modernizacji istniejących szaf sterowniczych
+          </Typography>
+        </Box>
+        <Box
+          sx={{
+            width: '100%',
+            textAlign: { xs: 'left', sm: 'left' },
+            fontSize: { xs: '0.85rem', sm: '1rem', md: '1.1rem' },
+            lineHeight: { xs: 1.2, sm: 1.5, md: 1.7 },
+            color: 'text.secondary',
+            mb: { xs: 2, sm: 4 },
+            fontWeight: 400,
+            // maxWidth: '800px',
+            // mx: 'auto',
+            px: { xs: 2, sm: 0 },
+          }}
+        >
+          <Typography component="h4" gutterBottom>
+            Specjalizujemy się w tworzeniu nowoczesnych szaf sterowniczych dopasowanych do Twoich indywidualnych potrzeb i specyfikacji projektu. Nasz proces obejmuje:
           </Typography>
         </Box>
 
-        <Grid container spacing={8} sx={{ mt: 2 }}>
+        <Grid
+          container
+          spacing={{ xs: 2, sm: 4 }}
+          sx={{
+            mt: { xs: 1, sm: 2 },
+            justifyContent: 'center',
+            alignItems: 'stretch',
+          }}
+        >
           {/* Wykonawstwo Szaf Sterowniczych */}
-          <Grid item xs={12} md={3}>
+          <Grid item xs={12} md={6}>
             <Card
               sx={{
-                bgcolor: '#1e1e1e00',
-                color: 'white',
-                borderRadius: 2,
+                // bgcolor: '#07182a',
+                backgroundImage: 'none',
+                backgroundColor: '#07182a',
+                color: '#fff',
+                borderRadius: 1,
                 width: '100%',
                 height: '100%',
                 display: 'flex',
                 flexDirection: 'column',
-                boxSizing: 'border-box',
-                    boxShadow: '0 0 24px 12px hsla(210, 46.00%, 55.70%, 0.20)', // shadow dla całej karty
-    border: '1px solid',
-    borderColor: 'grey.700',
+                boxShadow: 3,
+                alignItems: 'stretch',
+                justifyContent: 'center',
               }}
             >
-              <CardContent>
-                <Typography variant="h5" gutterBottom>
+              <CardContent sx={{ flexGrow: 1, width: '100%' }}>
+                <Typography
+                  variant="h5"
+                  sx={{
+                    fontWeight: 600,
+                    color: '#fff',
+                    fontSize: { xs: '1.1rem', sm: '1.25rem', md: '1.5rem' },
+                  }}
+                  gutterBottom
+                >
                   Wykonawstwo szaf sterowniczych
                 </Typography>
-                <Divider sx={{ my: 2, borderColor: 'grey.600' }} />
-                <Box sx={{
-                  textAlign: 'left',
-                  marginLeft: { xs: 0, sm: '40px' },
-                  maxWidth: 700,
-                  display: 'flex',
-                  flexDirection: 'column',
-                  gap: 1,
-                }}>
-                  <Box>Projektowanie i optymalizacja układów sterowania</Box>
-                  <Box>Dobór wysokiej jakości komponentów</Box>
-                  <Box>Profesjonalny montaż i okablowanie</Box>
-                  <Box>Testowanie i uruchomienie</Box>
-                  <Box>Dokumentacja powykonawcza</Box>
+                <Divider sx={{ my: 2, borderColor: 'grey.300' }} />
+                <Box
+                  component="ul"
+                  sx={{
+                    textAlign: 'left',
+                    pl: 0,
+                    mb: 2,
+                    color: 'text.secondary',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: 5,
+                    fontSize: { xs: '0.9rem', sm: '1rem', md: '1.05rem' },
+                  }}
+                >
+                  {/* ...lista bez zmian... */}
+                  <li style={{ display: 'flex', alignItems: 'flex-start', listStyle: 'none', marginLeft: 0 }}>
+                    <CheckCircleIcon color="primary" sx={{ mr: 1 }} />
+                    Projektowanie i optymalizacja układów sterowania: Tworzymy efektywne i niezawodne schematy elektryczne oraz układy sterowania. Przywiązujemy wagę do ergonomii i łatwości serwisowania, co przekłada się na długotrwałą i bezproblemową eksploatację. Projektujemy rozwiązania zarówno dla prostych aplikacji, jak i złożonych systemów automatyki przemysłowej.
+                  </li>
+                  <li style={{ display: 'flex', alignItems: 'flex-start', listStyle: 'none', marginLeft: 0 }}>
+                    <CheckCircleIcon color="primary" sx={{ mr: 1 }} />
+                    Dobór wysokiej jakości komponentów: Korzystamy wyłącznie ze sprawdzonych podzespołów renomowanych producentów, co gwarantuje trwałość, niezawodność i bezpieczeństwo działania szaf. Wybieramy komponenty optymalne pod kątem wydajności, kosztów i dostępności serwisu, takie jak sterowniki PLC, przekaźniki, zasilacze czy elementy zabezpieczające.
+                  </li>
+                  <li style={{ display: 'flex', alignItems: 'flex-start', listStyle: 'none', marginLeft: 0 }}>
+                    <CheckCircleIcon color="primary" sx={{ mr: 1 }} />
+                    Profesjonalny montaż i okablowanie: Dbamy o precyzję montażu oraz estetykę okablowania, zgodnie z obowiązującymi normami branżowymi i przepisami bezpieczeństwa. Każdy przewód jest odpowiednio oznaczony i ułożony, co ułatwia późniejsze diagnostykę i konserwację. Stosujemy techniki montażu, które zapewniają maksymalną niezawodność połączeń.
+                  </li>
+                  <li style={{ display: 'flex', alignItems: 'flex-start', listStyle: 'none', marginLeft: 0 }}>
+                    <CheckCircleIcon color="primary" sx={{ mr: 1 }} />
+                    Testowanie i uruchomienie: Każda wykonana przez nas szafa sterownicza jest poddawana rygorystycznym testom funkcjonalnym i bezpieczeństwa jeszcze przed opuszczeniem naszej pracowni. Następnie przeprowadzamy rozruch systemu u klienta, zapewniając jego pełną integrację z istniejącą infrastrukturą i optymalne działanie w warunkach rzeczywistych.
+                  </li>
+                  <li style={{ display: 'flex', alignItems: 'flex-start', listStyle: 'none', marginLeft: 0 }}>
+                    <CheckCircleIcon color="primary" sx={{ mr: 1 }} />
+                    Dokumentacja powykonawcza: Zapewniamy kompletną i czytelną dokumentację powykonawczą, która zawiera schematy elektryczne, listy komponentów, instrukcje obsługi oraz protokoły testów. Dzięki temu masz pełny wgląd w budowę i działanie szafy, co jest kluczowe dla serwisu i ewentualnych przyszłych modyfikacji.
+                  </li>
                 </Box>
-              </CardContent>
-              <Box sx={{ p: 2, textAlign: 'left', }}>
                 <Button
                   variant="outlined"
-                  color="primary"
+                  color="secondary"
                   size="small"
                   sx={{
                     ml: { xs: 0, sm: 2 },
                     mt: { xs: 2, sm: 0 },
-                    fontWeight: 100,
-                    borderWidth: 1,
-                    borderRadius: 1,
-                    px: 4,
-                    py: 1.5,
-                    fontSize: { xs: '1rem', sm: '1.1rem' },
-                    textTransform: 'none',
                   }}
-                  fullWidth={true}
+                  component="a"
+                  href="/oferta/servis-i-utrzymanie-ruchu"
                 >
-                  Zapytaj o wykonanie szafy
+                  Sczegóły
                 </Button>
-              </Box>
+              </CardContent>
             </Card>
           </Grid>
 
@@ -105,61 +157,81 @@ export default function Servis() {
           <Grid item xs={12} md={6}>
             <Card
               sx={{
-                bgcolor: '#1e1e1e00',
-                color: 'white',
-                borderRadius: 2,
+                              backgroundImage: 'none',
+                backgroundColor: '#07182a',
+                color: '#fff',
+                borderRadius: 1,
                 width: '100%',
                 height: '100%',
                 display: 'flex',
                 flexDirection: 'column',
-                boxSizing: 'border-box',
-                    boxShadow: '0 0 24px 12px hsla(210, 46.00%, 55.70%, 0.20)', // shadow dla całej karty
-    border: '1px solid',
-    borderColor: 'grey.700',
+                boxShadow: 3,
+                alignItems: 'stretch',
+                justifyContent: 'center',
               }}
             >
-              <CardContent>
-                <Typography variant="h5" gutterBottom>
+              <CardContent sx={{ flexGrow: 1, width: '100%' }}>
+                <Typography
+                  variant="h5"
+                  sx={{
+                    fontWeight: 600,
+                    color: 'primary.main',
+                    fontSize: { xs: '1.1rem', sm: '1.25rem', md: '1.5rem' },
+                  }}
+                  gutterBottom
+                >
                   Modernizacja szaf sterowniczych
                 </Typography>
-                <Divider sx={{ my: 2, borderColor: 'grey.600' }} />
-                <Box sx={{
-                  textAlign: 'left',
-                  marginLeft: { xs: 0, sm: '40px' },
-                  maxWidth: 700,
-                  display: 'flex',
-                  flexDirection: 'column',
-                  gap: 1,
-                }}>
-                  <Box>Analiza istniejących systemów sterowania</Box>
-                  <Box>Wymiana przestarzałych komponentów</Box>
-                  <Box>Integracja nowych technologii (np. PLC, HMI)</Box>
-                  <Box>Dostosowanie do nowych wymagań bezpieczeństwa</Box>
-                  <Box>Optymalizacja oprogramowania sterującego</Box>
+                <Divider sx={{ my: 2, borderColor: 'grey.300' }} />
+                <Box
+                  component="ul"
+                  sx={{
+                    textAlign: 'left',
+                    pl: 0,
+                    mb: 2,
+                    color: 'text.secondary',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: 5,
+                    fontSize: { xs: '0.9rem', sm: '1rem', md: '1.05rem' },
+                  }}
+                >
+                  {/* ...lista bez zmian... */}
+                  <li style={{ display: 'flex', alignItems: 'flex-start', listStyle: 'none', marginLeft: 0 }}>
+                    <CheckCircleIcon color="primary" sx={{ mr: 1, mb: 3 }} />
+                    Analiza istniejących systemów sterowania: Przeprowadzamy szczegółową audyt obecnego stanu szaf, identyfikując przestarzałe elementy, potencjalne problemy z bezpieczeństwem oraz obszary, w których można wprowadzić ulepszenia technologiczne. Ocena obejmuje zarówno hardware, jak i oprogramowanie sterujące.
+                  </li>
+                  <li style={{ display: 'flex', alignItems: 'flex-start', listStyle: 'none', marginLeft: 0 }}>
+                    <CheckCircleIcon color="primary" sx={{ mr: 1 }} />
+                    Wymiana przestarzałych komponentów: Zastępujemy zużyte lub wycofane z produkcji elementy nowymi, wydajniejszymi i łatwiej dostępnymi częściami. Może to obejmować przekaźniki, sterowniki, czujniki czy elementy wykonawcze, co znacząco poprawia niezawodność i stabilność działania systemu.
+                  </li>
+                  <li style={{ display: 'flex', alignItems: 'flex-start', listStyle: 'none', marginLeft: 0 }}>
+                    <CheckCircleIcon color="primary" sx={{ mr: 1 }} />
+                    Integracja nowych technologii: Wdrażamy innowacyjne rozwiązania, takie jak programowalne sterowniki logiczne (PLC), panele operatorskie (HMI) z intuicyjnym interfejsem, systemy wizualizacji SCADA czy zdalny dostęp. Integracja ta zwiększa automatyzację, kontrolę i elastyczność systemu sterowania.
+                  </li>
+                  <li style={{ display: 'flex', alignItems: 'flex-start', listStyle: 'none', marginLeft: 0 }}>
+                    <CheckCircleIcon color="primary" sx={{ mr: 1 }} />
+                    Dostosowanie do nowych wymagań bezpieczeństwa: Aktualizujemy szafy sterownicze, aby spełniały najnowsze normy bezpieczeństwa maszyn (np. EN ISO 13849). Wprowadzamy zabezpieczenia awaryjne, systemy blokad oraz dodatkowe środki ochronne, minimalizując ryzyko wypadków i awarii, co jest kluczowe w przemyśle.
+                  </li>
+                  <li style={{ display: 'flex', alignItems: 'flex-start', listStyle: 'none', marginLeft: 0 }}>
+                    <CheckCircleIcon color="primary" sx={{ mr: 1 }} />
+                    Optymalizacja oprogramowania sterującego: Uaktualniamy i optymalizujemy istniejące oprogramowanie sterowników PLC oraz paneli HMI. Poprawiamy logikę sterowania, algorytmy PID i interfejsy użytkownika, co prowadzi do zwiększenia wydajności procesów, zmniejszenia zużycia energii i poprawy ergonomii pracy operatorów.
+                  </li>
                 </Box>
-              </CardContent>
-              <Box sx={{ p: 2, textAlign: 'left',  }}>
                 <Button
                   variant="outlined"
-                  color="primary"
+                  color="secondary"
                   size="small"
                   sx={{
                     ml: { xs: 0, sm: 2 },
                     mt: { xs: 2, sm: 0 },
-                    fontWeight: 600,
-                    borderWidth: 1,
-                    borderRadius: 1,
-                    px: 4,
-                    py: 1.5,
-                    fontSize: { xs: '1rem', sm: '1.1rem' },
-                    textTransform: 'none',
-                    
                   }}
-                  fullWidth={true}
+                  component="a"
+                  href="/oferta/servis-i-utrzymanie-ruchu"
                 >
-                  Skonsultuj modernizację szafy
+                  Sczegóły
                 </Button>
-              </Box>
+              </CardContent>
             </Card>
           </Grid>
         </Grid>

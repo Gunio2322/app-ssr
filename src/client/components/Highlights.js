@@ -78,7 +78,7 @@ export default function Highlights() {
       >
         <Box
           sx={{
-            width: { sm: '100%', md: '60%' },
+            width: { sm: '100%', md: '100%' },
           
             textAlign: { sm: 'left', md: 'left' },
           }}
@@ -102,8 +102,8 @@ Nasz zespół specjalistów z wieloletnim doświadczeniem w branży automatyki i
                   color: 'inherit',
                   p: 3,
                   height: '100%',
-                  borderColor: 'hsla(240, 2.70%, 7.30%, 0.30)',
-                  backgroundColor: '#3757ab70',
+                  // borderColor: 'hsla(240, 2.70%, 7.30%, 0.30)',
+                  backgroundColor: '#07182a',
                 }}
               >
                 <Box sx={{ opacity: '50%' }}>{item.icon}</Box>

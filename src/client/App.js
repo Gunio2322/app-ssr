@@ -40,9 +40,9 @@ const App = () => {
                     <Route path="/o-firmie" element={<About />} />
                     <Route path="/kontakt" element={<Contact />} />
                     <Route path="/oferta/szafy-sterownicze" element={<Prefabrication />} /> 
-                    <Route path="/oferta/modernizacja-szaf" element={<Modernization />} />
+                    <Route path="/oferta/modernizacja-szaf-sterowniczych" element={<Modernization />} />
                     <Route path="/oferta/programowanie-plc" element={<Plc />} />
-                    <Route path="/oferta/utrzymanie-ruchu" element={<DurDiagnostic />} /> 
+                    <Route path="/oferta/servis-i-utrzymanie-ruchu" element={<DurDiagnostic />} /> 
                     <Route path="/oferta" element={<Offerts />} />
                     
                 </Routes>
