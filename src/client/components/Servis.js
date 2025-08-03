@@ -86,15 +86,43 @@ export default function Servis() {
                 boxShadow: 3,
                 alignItems: 'stretch',
                 justifyContent: 'center',
-              }}
-            >
-              <CardContent sx={{ flexGrow: 1, width: '100%' }}>
+                }}
+              >
+
+              <Box
+                sx={{
+                width: '100%',
+                display: 'flex',
+                justifyContent: 'center',
+                alignItems: 'center',
+                pt: { xs: 2, sm: 3 },
+                pb: { xs: 2, sm: 3 },
+                }}
+              >
+                <img
+                src={
+                  typeof window !== 'undefined' && window.matchMedia('(max-width:600px)').matches
+                  ? '/static/images/montaz-szafy-sterowniczej.webp'
+                  : '/static/images/montaz-nowej-szafy-sterowniczej.webp'
+                }
+                alt="Montaż szafy sterowniczej"
+                style={{
+                  maxWidth: '100%',
+                  height: 'auto',
+                  borderRadius: 8,
+                  boxShadow: '0 4px 24px rgba(0,0,0,0.15)',
+                }}
+                loading="lazy"
+                />
+              </Box>
+
+                <CardContent sx={{ flexGrow: 1, width: '100%' }}>
                 <Typography
                   variant="h5"
                   sx={{
-                    fontWeight: 600,
-                    color: '#fff',
-                    fontSize: { xs: '1.1rem', sm: '1.25rem', md: '1.5rem' },
+                  fontWeight: 600,
+                  color: '#fff',
+                  fontSize: { xs: '1.1rem', sm: '1.25rem', md: '1.5rem' },
                   }}
                   gutterBottom
                 >
@@ -104,14 +132,14 @@ export default function Servis() {
                 <Box
                   component="ul"
                   sx={{
-                    textAlign: 'left',
-                    pl: 0,
-                    mb: 2,
-                    color: 'text.secondary',
-                    display: 'flex',
-                    flexDirection: 'column',
-                    gap: 5,
-                    fontSize: { xs: '0.9rem', sm: '1rem', md: '1.05rem' },
+                  textAlign: 'left',
+                  pl: 0,
+                  mb: 2,
+                  color: 'text.secondary',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: 5,
+                  fontSize: { xs: '0.9rem', sm: '1rem', md: '1.05rem' },
                   }}
                 >
                   {/* ...lista bez zmian... */}
@@ -170,6 +198,32 @@ export default function Servis() {
                 justifyContent: 'center',
               }}
             >
+
+            <Box
+              sx={{
+                width: '100%',
+                display: 'flex',
+                justifyContent: 'center',
+                alignItems: 'center',
+                pt: { xs: 2, sm: 3 },
+                pb: { xs: 2, sm: 3 },
+              }}
+            >
+              <img
+                src="/static/images/modernizacja-szafy-sterowniczej.webp"
+                alt="Szafa sterownicza"
+                style={{
+                  maxWidth: '100%',
+                  height: 'auto',
+                  borderRadius: 8,
+                  boxShadow: '0 4px 24px rgba(0,0,0,0.15)',
+                }}
+                loading="lazy"
+              />
+            </Box>
+
+
+
               <CardContent sx={{ flexGrow: 1, width: '100%' }}>
                 <Typography
                   variant="h5"
